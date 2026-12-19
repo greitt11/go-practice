@@ -102,4 +102,9 @@ func booksByAuthor(books []Book) map[string]int {
 	return m
 }
 
-func main() {}
+func main() {
+	l := todo.NewList()
+	l.Add("Задача 1")
+	l.Add("Задача 2")
+	l.Print()
+}
